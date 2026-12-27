@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Duba Prasanna
 
-<!--
-**PrasannaDuba/PrasannaDuba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science and Engineering student at Sri Venkateshwara College of Engineering and Technology. I enjoy front-end development, especially making web pages easy to use on both phones and desktops.
 
-Here are some ideas to get you started:
+## Web development projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I completed two projects during my full-stack web development internship at **Dexterity Edtech** in 2025.
+
+### Event Celebration Booking System
+
+This project explored how someone could book a private theatre for a celebration. The focus was on presenting event information and guiding users through the booking process.
+
+### Developer Portfolio Web Application
+
+I organized a developer's profile, technical skills and projects into a single website so visitors could see what the developer knows and what they've built.
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Front end | HTML5, CSS3, JavaScript, React.js, Bootstrap, responsive web design |
+| Back end | Python, Flask, Django, REST APIs |
+| Databases | MySQL, SQLite |
+| Tools | Git, GitHub, VS Code, Postman |
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/prasanna-duba-534094440/)
