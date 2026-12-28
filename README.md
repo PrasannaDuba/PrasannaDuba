@@ -10,6 +10,8 @@ I completed two projects during my full-stack web development internship at **De
 
 This project explored how someone could book a private theatre for a celebration. The focus was on presenting event information and guiding users through the booking process.
 
+[View the booking system source code and setup instructions](https://github.com/PrasannaDuba/event-celebration-booking-system)
+
 ### Developer Portfolio Web Application
 
 I organized a developer's profile, technical skills and projects into a single website so visitors could see what the developer knows and what they've built.
